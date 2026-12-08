@@ -1,0 +1,2 @@
+location,latitude,longitude,x-coordinate,y-coordinate,date,day_of_week,time_recorded,t_minutes_after_midnight,time_slot,estimated_occupancy_N,signal_strength_dBm,avg_latency_ms,download_throughput_Mbps,upload_throughput_Mbps,packet_loss_pct,gateway_avg_latency_ms,gateway_packet_loss_pct,ssid,bssid,os_detected,speedtest_server_id
+bh,14.647575,121.064389,-464.858,-125.38,12-09-2026,Wednesday,03:51:36,231.6,outside_window,6,-56.0,15.0,83.471,69.7441,0.0,8.0,0.0,3B1B2,bc:df:58:fc:69:57,Windows,5334
